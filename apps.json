@@ -647,6 +647,15 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.36.1",
+          "buildVersion": "281",
+          "date": "2026-11-29",
+          "localizedDescription": "Build 1bb01b6",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer.ipa",
+          "size": 3345085,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.36.0",
           "buildVersion": "280",
           "date": "2026-11-18",
