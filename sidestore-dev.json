@@ -13,6 +13,15 @@
       "versions": [
         {
           "version": "0.7.0",
+          "buildVersion": "0713",
+          "date": "2026-11-30T00:08:39.236841+00:00",
+          "localizedDescription": "build33-refresh-fixes: When a refresh's profile install is rejected, the retry now re-signs and reinstalls the app exactly like a clean reinstall (fixes LiveContainer failing with 'A valid provisioning profile for this executable was not found' / 0xe8008015 after the 0712 fix). App group IDs are no longer given the team ID twice (group.X.TEAM.TEAM). Note: the retry drops any custom Info.plist/entitlements edits for that app, same as a reinstall. Includes all 0712 fixes. Not proven on device; test and send log.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/sidestore-build33.ipa",
+          "size": 31089096,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.7.0",
           "buildVersion": "0712",
           "date": "2026-11-29T18:57:18.553652+00:00",
           "localizedDescription": "build32-refresh-fixes: LiveContainer (and other apps with extensions) refresh fallback no longer fails with 'A nested bundle identifier does not start with its containing application's identifier' - cached resigned bundle IDs are no longer written back into the app before re-signing. SideStore that fails profile install during Refresh All is now retried on its own after the other apps finish (it may restart SideStore). Includes all build30 fixes. Not proven on device; test and send log.",
