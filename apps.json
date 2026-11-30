@@ -647,6 +647,15 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.41.0",
+          "buildVersion": "296",
+          "date": "2026-11-30",
+          "localizedDescription": "Build fb24d24",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer.ipa",
+          "size": 3323599,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.40.0",
           "buildVersion": "295",
           "date": "2026-11-30",
