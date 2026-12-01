@@ -647,6 +647,15 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.44.2",
+          "buildVersion": "355",
+          "date": "2026-12-01",
+          "localizedDescription": "Build 72ffbdc",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer.ipa",
+          "size": 4435755,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.44.1",
           "buildVersion": "353",
           "date": "2026-12-01",
@@ -1441,11 +1450,21 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.44.2",
+          "buildVersion": "355",
+          "date": "2026-12-01",
+          "localizedDescription": "Same as PadelScorer 0.44.2 (355) with the Watch app removed so it installs on devices without a paired Apple Watch (e.g. iPad). Bundle ID com.padelscorer.app.nowatch. Build 72ffbdc.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "size": 2484492,
+          "minOSVersion": "26.0",
+          "sha256": "76619019af252176fa7287b2c3c445aef7bdd9f86fa8ea2d382b27a428ac9991"
+        },
+        {
           "version": "0.44.1",
           "buildVersion": "353",
           "date": "2026-12-01T18:16:41+00:00",
           "localizedDescription": "New iPad sidebar, two-column Statistics, redesigned scoring and Light/Dark/Automatic appearance. Includes iOS widgets, without an embedded Watch app.",
-          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/d144ce46c86dbe3b9d1ce6d6ee094a725d7dfb33/ipas/padelscorer-nowatch.ipa",
           "size": 2487797,
           "minOSVersion": "26.0",
           "sha256": "94a3d09191dd6575ae5dbe87828df89d61943562c00e03060f546904680f2f57"
