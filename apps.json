@@ -647,6 +647,15 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.45.0",
+          "buildVersion": "365",
+          "date": "2026-12-02",
+          "localizedDescription": "Build b4cc990",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer.ipa",
+          "size": 4497392,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.44.2",
           "buildVersion": "355",
           "date": "2026-12-01",
@@ -1450,11 +1459,21 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.45.0",
+          "buildVersion": "365",
+          "date": "2026-12-02",
+          "localizedDescription": "Same as PadelScorer 0.45.0 (365) with the Watch app removed so it installs on devices without a paired Apple Watch (e.g. iPad). Bundle ID com.padelscorer.app.nowatch. Build b4cc990.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "size": 2504593,
+          "minOSVersion": "26.0",
+          "sha256": "2c4de82bebf0380a4a87a4b5a1c8d5da55196cc50cbc0330d219522fe768d5bd"
+        },
+        {
           "version": "0.44.2",
           "buildVersion": "355",
           "date": "2026-12-01",
           "localizedDescription": "Same as PadelScorer 0.44.2 (355) with the Watch app removed so it installs on devices without a paired Apple Watch (e.g. iPad). Bundle ID com.padelscorer.app.nowatch. Build 72ffbdc.",
-          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/bdc57cc569ffa2bb91c2e6772497760b2778f2d4/ipas/padelscorer-nowatch.ipa",
           "size": 2484492,
           "minOSVersion": "26.0",
           "sha256": "76619019af252176fa7287b2c3c445aef7bdd9f86fa8ea2d382b27a428ac9991"
