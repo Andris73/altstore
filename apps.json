@@ -647,6 +647,15 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.46.0",
+          "buildVersion": "367",
+          "date": "2026-12-02",
+          "localizedDescription": "Build 86f446e",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer.ipa",
+          "size": 4521925,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.45.0",
           "buildVersion": "365",
           "date": "2026-12-02",
@@ -1459,11 +1468,21 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.46.0",
+          "buildVersion": "367",
+          "date": "2026-12-02",
+          "localizedDescription": "Same as PadelScorer 0.46.0 (367) with the Watch app removed so it installs on devices without a paired Apple Watch (e.g. iPad). Bundle ID com.padelscorer.app.nowatch. Build 86f446e.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "size": 2527063,
+          "minOSVersion": "26.0",
+          "sha256": "c8ed727053f60080cb79a73dbc911ece41a06ec69904a66b6db8ba3a430534f2"
+        },
+        {
           "version": "0.45.0",
           "buildVersion": "365",
           "date": "2026-12-02",
           "localizedDescription": "Same as PadelScorer 0.45.0 (365) with the Watch app removed so it installs on devices without a paired Apple Watch (e.g. iPad). Bundle ID com.padelscorer.app.nowatch. Build b4cc990.",
-          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/735516517d5a6b3b202edc0ef95e6745a2f8b52c/ipas/padelscorer-nowatch.ipa",
           "size": 2504593,
           "minOSVersion": "26.0",
           "sha256": "2c4de82bebf0380a4a87a4b5a1c8d5da55196cc50cbc0330d219522fe768d5bd"
