@@ -647,6 +647,15 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.46.1",
+          "buildVersion": "369",
+          "date": "2026-12-07",
+          "localizedDescription": "Build dd67dad",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer.ipa",
+          "size": 4524692,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.46.0",
           "buildVersion": "367",
           "date": "2026-12-02",
@@ -1468,11 +1477,21 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.46.1",
+          "buildVersion": "369",
+          "date": "2026-12-07",
+          "localizedDescription": "Same as PadelScorer 0.46.1 (369) with the Watch app removed so it installs on devices without a paired Apple Watch (e.g. iPad). Bundle ID com.padelscorer.app.nowatch. Build dd67dad.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "size": 2528600,
+          "minOSVersion": "26.0",
+          "sha256": "4f56b31bd1bc78e7f62747e92f6f6320f55d87314505f5ec34fe2fa46913d466"
+        },
+        {
           "version": "0.46.0",
           "buildVersion": "367",
           "date": "2026-12-02",
           "localizedDescription": "Same as PadelScorer 0.46.0 (367) with the Watch app removed so it installs on devices without a paired Apple Watch (e.g. iPad). Bundle ID com.padelscorer.app.nowatch. Build 86f446e.",
-          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/caa1929f42c5e1faee5f208a13d64c34037f39dd/ipas/padelscorer-nowatch.ipa",
           "size": 2527063,
           "minOSVersion": "26.0",
           "sha256": "c8ed727053f60080cb79a73dbc911ece41a06ec69904a66b6db8ba3a430534f2"
