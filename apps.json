@@ -647,6 +647,15 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.46.2",
+          "buildVersion": "374",
+          "date": "2026-12-11",
+          "localizedDescription": "Build 486f002",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer.ipa",
+          "size": 4530735,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.46.1",
           "buildVersion": "369",
           "date": "2026-12-07",
@@ -1477,11 +1486,21 @@
       "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/padelscorer.png",
       "versions": [
         {
+          "version": "0.46.2",
+          "buildVersion": "374",
+          "date": "2026-12-11",
+          "localizedDescription": "Same as PadelScorer 0.46.2 (374) with the Watch app removed so it installs on devices without a paired Apple Watch (e.g. iPad). Bundle ID com.padelscorer.app.nowatch. Build 486f002.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "size": 2534867,
+          "minOSVersion": "26.0",
+          "sha256": "1a2710ab15ccd2a1cf058d8f0c81878a0aee382c052173f8009dc03193bbdcf1"
+        },
+        {
           "version": "0.46.1",
           "buildVersion": "369",
           "date": "2026-12-07",
           "localizedDescription": "Same as PadelScorer 0.46.1 (369) with the Watch app removed so it installs on devices without a paired Apple Watch (e.g. iPad). Bundle ID com.padelscorer.app.nowatch. Build dd67dad.",
-          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch.ipa",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/65c40704de2ad47ee4a27c482d468aca1d4ec28e/ipas/padelscorer-nowatch.ipa",
           "size": 2528600,
           "minOSVersion": "26.0",
           "sha256": "4f56b31bd1bc78e7f62747e92f6f6320f55d87314505f5ec34fe2fa46913d466"
