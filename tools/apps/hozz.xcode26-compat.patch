@@ -1,0 +1,24 @@
+diff --git i/Sources/HozzHealth/ExportTranscoder.swift w/Sources/HozzHealth/ExportTranscoder.swift
+index 0124245..0c1ed21 100644
+--- i/Sources/HozzHealth/ExportTranscoder.swift
++++ w/Sources/HozzHealth/ExportTranscoder.swift
+@@ -406,7 +406,8 @@ enum ExportTranscoder {
+         let source = object["source"] as? [String: Any] ?? [:]
+         let isResolved = medication["state"] as? String == "resolved"
+ 
+-        return [
++        // Xcode 26 / Swift 6.2 cannot type-check this literal inline; the typed local is equivalent.
++        let cells: [String] = [
+             object["id"] as? String ?? "",
+             object["startDate"] as? String ?? "",
+             object["endDate"] as? String ?? "",
+@@ -427,7 +428,8 @@ enum ExportTranscoder {
+             object["unit"] as? String ?? "",
+             (medication["isArchived"] as? Bool).map(String.init) ?? "",
+             source["name"] as? String ?? ""
+-        ].map(escape).joined(separator: ",")
++        ]
++        return cells.map(escape).joined(separator: ",")
+     }
+ 
+     // MARK: - State of Mind

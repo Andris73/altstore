@@ -1,0 +1,10 @@
+{
+  "name": "Hozz",
+  "bundleIdentifier": "com.thatcube.Hozz",
+  "developerName": "Brando Moore (unofficial build by Andris73)",
+  "subtitle": "Apple Health export to destinations you own",
+  "localizedDescription": "Unofficial self-built copy of Hozz, the open-source Apple Health exporter (InfluxDB, MQTT, Home Assistant, files). Built unsigned from https://github.com/brandomoore/Hozz at commit 6431f0f8e4ae95cca292a81cf53772e2c73f0dbd with Xcode 26.0.1, plus one behaviour-neutral compile patch (tools/apps/hozz.xcode26-compat.patch in this source repo). Licence: GPL-3.0 with App Store exception. Needs a signer that grants the HealthKit capability; without it the app opens but cannot read Health.",
+  "iconURL": "https://raw.githubusercontent.com/Andris73/altstore/master/icons/hozz.png",
+  "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/hozz.ipa",
+  "minOSVersion": "17.0"
+}
