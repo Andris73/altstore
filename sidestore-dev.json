@@ -86,6 +86,15 @@
       "tintColor": "30D158",
       "versions": [
         {
+          "version": "0.47.1",
+          "buildVersion": "392",
+          "date": "2026-12-25T19:45:29.199035+00:00",
+          "localizedDescription": "0.47.1 beta: the Watch now asks to read heart rate, so heart rate and calories show on the Watch during the match and in match detail on the phone. Workout page is the next page after the score; the result screen says whether the workout was saved; a Watch workout log is in Settings > About > Health check. Needs SideStore 0.7.0 (0714). Choose Register App ID for Each Extension.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-beta-392.ipa",
+          "size": 5107592,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.47.0",
           "buildVersion": "385",
           "date": "2026-12-25T02:23:30.554127+00:00",
