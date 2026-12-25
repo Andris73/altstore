@@ -51,7 +51,7 @@
           "version": "0.7.2296",
           "buildVersion": "700",
           "date": "2026-09-30T19:45:29+01:00",
-          "localizedDescription": "fix229-build12: SECOND phone/watch pair fix. A provisioning profile is a device whitelist \u2014 sign-in registered only the iPhone, and the paired watch's UDID was read from companion_proxy ~3s AFTER the watch profile had already been downloaded. Apple therefore issued a watchOS-platform profile that did not list the watch, and watchOS installd rejected the app at 40% VerifyingApplication with 0xe8008015 (ApplicationVerificationFailed). Now the companion_proxy device registry is queried BEFORE provisioning a watch bundle, and every paired watch is registered on the team as a watchOS-type device (DTDK_Platform=watchos). Non-fatal by design: no watch, no companion_proxy, or a device-limit refusal cannot regress the iPhone install. Swift-only \u2014 no FFI change. Look for 'Paired watch UDID(s)' + 'as watchOS device on team' in the log before the deviceType 16 profile fetch.",
+          "localizedDescription": "fix229-build12: SECOND phone/watch pair fix. A provisioning profile is a device whitelist — sign-in registered only the iPhone, and the paired watch's UDID was read from companion_proxy ~3s AFTER the watch profile had already been downloaded. Apple therefore issued a watchOS-platform profile that did not list the watch, and watchOS installd rejected the app at 40% VerifyingApplication with 0xe8008015 (ApplicationVerificationFailed). Now the companion_proxy device registry is queried BEFORE provisioning a watch bundle, and every paired watch is registered on the team as a watchOS-type device (DTDK_Platform=watchos). Non-fatal by design: no watch, no companion_proxy, or a device-limit refusal cannot regress the iPhone install. Swift-only — no FFI change. Look for 'Paired watch UDID(s)' + 'as watchOS device on team' in the log before the deviceType 16 profile fetch.",
           "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/sidestore-fix229.ipa",
           "size": 30921790,
           "minOSVersion": "15.0"
@@ -60,7 +60,7 @@
           "version": "0.7.2295",
           "buildVersion": "700",
           "date": "2026-09-21T13:15:00-00:00",
-          "localizedDescription": "fix229-build11: root-cause fix. lockdownd_pair was declared in the FFI header but never linked into the library (missing default feature) \u2014 every prior crash was calling a phantom symbol regardless of Swift-side fixes. Fixed upstream (idevice v0.1.68-ss-cp229e). This should reach the watch Trust prompt.",
+          "localizedDescription": "fix229-build11: root-cause fix. lockdownd_pair was declared in the FFI header but never linked into the library (missing default feature) — every prior crash was calling a phantom symbol regardless of Swift-side fixes. Fixed upstream (idevice v0.1.68-ss-cp229e). This should reach the watch Trust prompt.",
           "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/sidestore-fix229.ipa",
           "size": 30911719,
           "minOSVersion": "15.0"
@@ -69,10 +69,30 @@
           "version": "0.7.2294",
           "buildVersion": "700",
           "date": "2026-09-21T12:30:00-00:00",
-          "localizedDescription": "fix229-build10-debug (SideStore 869f87d3 / minimuxer 0e365198): crash-durable watch-install breadcrumb. Reinstall PadelScorer, let it crash, relaunch SideStore, export log \u2014 look for [WatchInstall][prev] lines.",
+          "localizedDescription": "fix229-build10-debug (SideStore 869f87d3 / minimuxer 0e365198): crash-durable watch-install breadcrumb. Reinstall PadelScorer, let it crash, relaunch SideStore, export log — look for [WatchInstall][prev] lines.",
           "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/sidestore-fix229.ipa",
           "size": 30798867,
           "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "PadelScorer (beta)",
+      "bundleIdentifier": "com.padelscorer.app",
+      "developerName": "Andris73",
+      "subtitle": "Test builds before they reach the main feed",
+      "localizedDescription": "Test builds of PadelScorer. Installs over the normal PadelScorer and keeps its data. To go back, install PadelScorer from the main source again.",
+      "iconURL": "https://github.com/Andris73/altstore/raw/master/icons/padelscorer.png",
+      "tintColor": "30D158",
+      "versions": [
+        {
+          "version": "0.47.0",
+          "buildVersion": "385",
+          "date": "2026-12-25T02:23:30.554127+00:00",
+          "localizedDescription": "0.47.0 beta: the Watch records each match as a Health workout (heart rate, calories, labelled Padel) and match detail shows heart-rate stats and charts. Needs SideStore 0.7.0 (0714) for Health access; without it the app works as before. Choose Register App ID for Each Extension.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-beta-385.ipa",
+          "size": 5027592,
+          "minOSVersion": "26.0"
         }
       ]
     }
