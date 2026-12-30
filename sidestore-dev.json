@@ -95,6 +95,15 @@
       "tintColor": "30D158",
       "versions": [
         {
+          "version": "0.48.0",
+          "buildVersion": "408",
+          "date": "2026-12-30T20:08:05.392588+00:00",
+          "localizedDescription": "0.48.0 beta: seven themes (Settings > Appearance): Classic, Courtside, Pulse, Matchday, Night court, Volt, Clubhouse. The Watch follows the iPhone's theme and a joined iPad scoreboard draws in the host iPhone's theme. Tournaments: more reliable delivery of your match to the Watch, with the status shown beside 'My Watch scores for'; heart rate for the tournament games you play. Choose Register App ID for Each Extension.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-beta-408.ipa",
+          "size": 6736730,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.47.1",
           "buildVersion": "392",
           "date": "2026-12-25T19:45:29.199035+00:00",
@@ -110,6 +119,26 @@
           "localizedDescription": "0.47.0 beta: the Watch records each match as a Health workout (heart rate, calories, labelled Padel) and match detail shows heart-rate stats and charts. Needs SideStore 0.7.0 (0714) for Health access; without it the app works as before. Choose Register App ID for Each Extension.",
           "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-beta-385.ipa",
           "size": 5027592,
+          "minOSVersion": "26.0"
+        }
+      ]
+    },
+    {
+      "name": "PadelScorer no Watch (beta)",
+      "bundleIdentifier": "com.padelscorer.app.nowatch",
+      "developerName": "Andris73",
+      "subtitle": "Test builds for iPad and phones without a Watch",
+      "localizedDescription": "Test builds of PadelScorer (no Watch). Installs over the normal PadelScorer (no Watch) and keeps its data. To go back, install it from the main source again.",
+      "iconURL": "https://github.com/Andris73/altstore/raw/master/icons/padelscorer.png",
+      "tintColor": "30D158",
+      "versions": [
+        {
+          "version": "0.48.0",
+          "buildVersion": "408",
+          "date": "2026-12-30T20:08:05.392588+00:00",
+          "localizedDescription": "0.48.0 beta: seven themes (Settings > Appearance): Classic, Courtside, Pulse, Matchday, Night court, Volt, Clubhouse. The Watch follows the iPhone's theme and a joined iPad scoreboard draws in the host iPhone's theme. Tournaments: more reliable delivery of your match to the Watch, with the status shown beside 'My Watch scores for'; heart rate for the tournament games you play. Choose Register App ID for Each Extension.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch-beta-408.ipa",
+          "size": 3329297,
           "minOSVersion": "26.0"
         }
       ]
