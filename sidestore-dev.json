@@ -95,6 +95,15 @@
       "tintColor": "30D158",
       "versions": [
         {
+          "version": "0.48.1",
+          "buildVersion": "411",
+          "date": "2026-12-30T23:20:59.046466+00:00",
+          "localizedDescription": "0.48.1 beta: fixes the Watch Tournament screen flickering between 'No one picked', 'Sitting out' and 'Waiting for the iPhone'. On iPad the app is now the scoreboard only. Choose Register App ID for Each Extension.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-beta-411.ipa",
+          "size": 6805352,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "0.48.0",
           "buildVersion": "408",
           "date": "2026-12-30T20:08:05.392588+00:00",
@@ -132,6 +141,15 @@
       "iconURL": "https://github.com/Andris73/altstore/raw/master/icons/padelscorer.png",
       "tintColor": "30D158",
       "versions": [
+        {
+          "version": "0.48.1",
+          "buildVersion": "411",
+          "date": "2026-12-30T23:20:59.046466+00:00",
+          "localizedDescription": "0.48.1 beta: on iPad the app is now the scoreboard only: enter the code, see the board in the host iPhone's theme, one-tap reconnect. iPhones keep the full app.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/padelscorer-nowatch-beta-411.ipa",
+          "size": 3386196,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "0.48.0",
           "buildVersion": "408",
