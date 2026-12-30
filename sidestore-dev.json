@@ -13,6 +13,15 @@
       "versions": [
         {
           "version": "0.7.0",
+          "buildVersion": "0715",
+          "date": "2026-12-30T13:58:08.563023+00:00",
+          "localizedDescription": "build35: sign-in fix for Apple's 25 Dec 2026 change. Apple now rejects sign-in with -20970 (\"Your account information was entered incorrectly\") unless the request names the calling app; SideStore now sends that identity on sign-in and 2FA requests. Saved header customisations are kept. Includes all 0714 changes (Health capability, deactivate fix). Not yet proven with a real sign-in; if sign-in still fails, send the log.",
+          "downloadURL": "https://github.com/Andris73/altstore/raw/master/ipas/sidestore-build35.ipa",
+          "size": 31103359,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.7.0",
           "buildVersion": "0714",
           "date": "2026-12-24T19:33:16.403516+00:00",
           "localizedDescription": "build34: (1) Apple Health: apps whose binaries declare HealthKit now get the HealthKit capability switched on for their App ID on free and paid accounts, for the iPhone app and an embedded Watch app. If Apple refuses it, the install continues without Health as before. (2) Deactivate/delete: the uninstall now waits for the device connection and retries once (fixes 'Deactivate Failed - MinimuxerError 37 - UninstallApp'). Includes all 0713 fixes. Not proven on device; test and send log.",
